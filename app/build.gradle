@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.madrasa.app'
+    namespace 'com.yousufshcool.app'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.madrasa.app"
+        applicationId "com.yousufshcool.app"
         minSdk 24
         targetSdk 34
         versionCode 2
