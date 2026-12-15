@@ -97,7 +97,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        getWindow().setStatusBarColor(Color.parseColor("#0a1060"));
+        getWindow().setStatusBarColor(Color.parseColor("#0b5a2f"));
 
         // Android 9 ও তার নিচে সংরক্ষণের অনুমতি লাগে
         if (Build.VERSION.SDK_INT <= 28) {
@@ -105,7 +105,7 @@ public class MainActivity extends Activity {
         }
 
         webView = new WebView(this);
-        webView.setBackgroundColor(Color.parseColor("#0a1060"));
+        webView.setBackgroundColor(Color.parseColor("#0b5a2f"));
         setContentView(webView);
 
         WebSettings s = webView.getSettings();
