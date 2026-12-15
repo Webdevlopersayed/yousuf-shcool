@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>মদিনাতুল উলুম</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #0a1060; }
+    iframe { width: 100%; height: 100%; border: 0; position: relative; z-index: 2; }
+    #loader {
+      position: fixed; inset: 0; z-index: 1;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      color: #fff; font-family: sans-serif; background: #0a1060;
+    }
+    #loader img { width: 110px; height: 110px; border-radius: 50%; margin-bottom: 20px; }
+    .spin {
+      width: 36px; height: 36px; border: 4px solid rgba(255,255,255,.25);
+      border-top-color: #e8c86a; border-radius: 50%;
+      animation: s 0.9s linear infinite; margin-top: 16px;
+    }
+    @keyframes s { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div id="loader">
+    <img src="logo.png" onerror="this.style.display='none'">
+    <div>অপেক্ষা করুন...</div>
+    <div class="spin"></div>
+  </div>
+  <iframe src="https://script.google.com/macros/s/AKfycbyvl-6__eDYPrs0DBGzSAr2IZ-_PzL96Oquzw6lR0ccxF4qmy6PagkSPcRGErqQtRJ1/exec" allow="clipboard-read; clipboard-write; fullscreen"></iframe>
+</body>
+</html>
